@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LOZ CORP RELOCATIONS</title>
+
+  <meta name="description" content="Professional relocation and administrative support for expats and organizations." />
+  <meta name="robots" content="index, follow" />
+
+  <style>
+    :root {
+      --bg: #0b0c10;
+      --panel: rgba(17, 19, 26, 0.70);
+      --text: #e9ecf1;
+      --muted: #a6adbb;
+      --line: rgba(233, 236, 241, 0.12);
+      --accent: #d6b46c;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body { height: 100%; }
+
+    body {
+      margin: 0;
+      background:
+        radial-gradient(1200px 600px at 20% 0%, rgba(214,180,108,0.08), transparent 60%),
+        radial-gradient(900px 500px at 90% 10%, rgba(214,180,108,0.06), transparent 55%),
+        var(--bg);
+      color: var(--text);
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      line-height: 1.5;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 28px 18px 60px;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 14px 16px;
+      border: 1px solid var(--line);
+      background: var(--panel);
+      backdrop-filter: blur(10px);
+      border-radius: 18px;
+    }
+
+    .brand { display: flex; flex-direction: column; gap: 2px; }
+    .brand strong { font-size: 14px; letter-spacing: 0.12em; }
+    .brand span { font-size: 12px; color: var(--muted); }
+
+    .actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,0.03);
+      color: var(--text);
+      font-weight: 600;
+      font-size: 13px;
+      transition: transform 0.08s ease, border-color 0.12s ease;
+      white-space: nowrap;
+    }
+    .btn:hover { transform: translateY(-1px); border-color: rgba(214,180,108,0.35); }
+
+    .btnPrimary {
+      border-color: rgba(214,180,108,0.35);
+      background: linear-gradient(180deg, rgba(214,180,108,0.18), rgba(255,255,255,0.03));
+    }
+
+    .hero {
+      margin-top: 22px;
+      padding: 26px 18px;
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      background: rgba(17, 19, 26, 0.55);
+    }
+
+    .kicker {
+      color: var(--accent);
+      letter-spacing: 0.16em;
+      font-weight: 700;
+      font-size: 12px;
+    }
+
+    h1 { margin: 10px 0 8px; font-size: 34px; letter-spacing: -0.02em; }
+
+    p { margin: 0; color: var(--muted); max-width: 72ch; }
+
+    .grid {
+      display: grid;
+      gap: 14px;
+      grid-template-columns: 1fr;
+      margin-top: 16px;
+    }
+    @media (min-width: 860px) { .grid { grid-template-columns: 1.2fr 0.8fr; } }
+
+    .card {
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: rgba(17, 19, 26, 0.55);
+      padding: 16px;
+    }
+    .card h2 { margin: 0 0 8px; font-size: 16px; letter-spacing: 0.02em; }
+
+    .list { margin: 0; padding-left: 18px; color: var(--muted); }
+    .list li { margin: 8px 0; }
+
+    .form { display: grid; gap: 10px; }
+
+    .input, .textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,0.03);
+      color: var(--text);
+      outline: none;
+    }
+    .textarea { min-height: 110px; resize: vertical; }
+
+    .small { font-size: 12px; color: var(--muted); }
+    .small a { text-decoration: underline; text-underline-offset: 3px; }
+
+    .footer {
+      margin-top: 18px;
+      padding-top: 14px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .note {
+      margin-top: 12px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="container">
+    <header class="nav">
+      <div class="brand">
+        <strong>LOZ CORP RELOCATIONS</strong>
+        <span>Relocation & Administrative Support</span>
+      </div>
+
+      <div class="actions">
+        <a class="btn btnPrimary" href="mailto:filip@lozcorprelocations.com">Email</a>
+        <a class="btn" href="tel:+37368854444">Call +373 688 54444</a>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="kicker">PROFESSIONAL RELOCATION SERVICES</div>
+      <h1>Reliable support for expats and organizations.</h1>
+      <p>
+        LOZ CORP RELOCATIONS assists international clients with housing, airport pickup and local onboarding,
+        administrative paperwork (including residence permits), and vehicle import support. Clear communication,
+        practical solutions, and a discreet, professional approach.
+      </p>
+
+      <div class="grid">
+        <div class="card">
+          <h2>Services</h2>
+          <ul class="list">
+            <li><strong>Apartment search & setup:</strong> shortlist options, viewings, move-in coordination.</li>
+            <li><strong>Airport pickup:</strong> single or multiple vehicles depending on group size.</li>
+            <li><strong>City onboarding:</strong> neighborhoods, essential services, and where to buy what you need.</li>
+            <li><strong>Residence permits & paperwork:</strong> guidance and administrative support.</li>
+            <li><strong>Vehicle import support:</strong> assistance with bringing personal cars (where applicable).</li>
+          </ul>
+          <div class="note">
+            If you are contacting us on behalf of an embassy or organization, please include the mission/organization name and expected arrival date(s).
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Contact</h2>
+
+          <form class="form" id="contactForm">
+            <input class="input" id="name" type="text" placeholder="Your name" aria-label="Your name" />
+            <input class="input" id="org" type="text" placeholder="Organization (optional)" aria-label="Organization" />
+            <textarea class="textarea" id="msg" placeholder="Describe what you need (arrival date, number of people, housing preferences, paperwork, vehicles, etc.)" aria-label="Message"></textarea>
+
+            <a class="btn btnPrimary" id="emailLink" href="mailto:filip@lozcorprelocations.com">
+              Email your request
+            </a>
+
+            <div class="small">
+              Or contact directly:
+              <a href="mailto:filip@lozcorprelocations.com">filip@lozcorprelocations.com</a> •
+              <a href="tel:+37368854444">+373 688 54444</a>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer">
+        <span>© <span id="year"></span> LOZ CORP RELOCATIONS. All rights reserved.</span>
+        <span>Email: filip@lozcorprelocations.com • Phone: +373 688 54444</span>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      const COMPANY = "LOZ CORP RELOCATIONS";
+      const EMAIL = "filip@lozcorprelocations.com";
+
+      const yearEl = document.getElementById("year");
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+      const nameEl = document.getElementById("name");
+      const orgEl = document.getElementById("org");
+      const msgEl = document.getElementById("msg");
+      const emailLink = document.getElementById("emailLink");
+
+      function encode(s) { return encodeURIComponent(s); }
+
+      function updateMailto() {
+        const name = (nameEl && nameEl.value || "").trim();
+        const org = (orgEl && orgEl.value || "").trim();
+        const msg = (msgEl && msgEl.value || "").trim();
+
+        const subject = COMPANY + " — Relocation request";
+        const body = [
+          "Name: " + (name || "-"),
+          "Organization: " + (org || "-"),
+          "",
+          "Request details:",
+          (msg || "-"),
+          "",
+          "Preferred contact method (email/phone):",
+          "",
+          "Country / City of relocation:",
+          "",
+          "Arrival date (if known):"
+        ].join("\n");
+
+        const href = "mailto:" + EMAIL + "?subject=" + encode(subject) + "&body=" + encode(body);
+        if (emailLink) emailLink.setAttribute("href", href);
+      }
+
+      ["input", "change"].forEach((evt) => {
+        if (nameEl) nameEl.addEventListener(evt, updateMailto);
+        if (orgEl) orgEl.addEventListener(evt, updateMailto);
+        if (msgEl) msgEl.addEventListener(evt, updateMailto);
+      });
+
+      updateMailto();
+    })();
+  </script>
+</body>
+</html>
